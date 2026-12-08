@@ -34,6 +34,14 @@
 
     [Подробнее →](projects/energopost.md)
 
+-   **Densitometry AI — ЛЦТ 2026** · хакатон
+
+    ---
+
+    Веб-прототип сервиса оценки качества денситометрических исследований: пакетная загрузка DICOM, интеграция с API, визуализация критериев качества и экспорт отчётов в XLSX.
+
+    [Подробнее →](projects/densitometry.md)
+
 -   **Deep Learning для медицинских изображений** · в процессе
 
     ---
@@ -60,6 +68,7 @@
 | ML / Data Science | NumPy, Pandas, scikit-learn, подготовка данных, feature engineering, классификация, валидация, ROC-AUC, Precision, Recall |
 | NLP / LLM | RAG, эмбеддинги, семантический поиск, cosine similarity, Qdrant, Ollama, bge-m3, Qwen, оценка retrieval |
 | Backend / базы данных | REST API, FastAPI, Node.js, PostgreSQL, WebSocket |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
 | Инженерные инструменты | Git, GitHub, Docker, Docker Compose, основы CI/CD и тестирования |
 | Изучаю сейчас | PyTorch, CNN, U-Net, обработка DICOM, сегментация изображений, аугментации |
 

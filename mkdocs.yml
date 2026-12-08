@@ -47,6 +47,7 @@ nav:
       - RAG-поиск по объявлениям: projects/rag.md
       - ML-сервис оценки ипотеки: projects/Proj_2.md
       - EnergoPost — Почта Тех: projects/energopost.md
+      - Densitometry AI — ЛЦТ 2026: projects/densitometry.md
       - Deep Learning для МРТ: projects/medical-imaging.md
       - Хакатон Газпром нефть: projects/Proj_1.md
   - Лабораторные работы:
