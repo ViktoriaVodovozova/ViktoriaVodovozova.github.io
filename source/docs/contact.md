@@ -1,18 +1,8 @@
-# **Контактная информация**
+# Контакты
 
-### Modile phone
-[+7910232055](tel:+7910232055)
-### Email
-[Vikktoriaa2508@mail.ru](mailto:Vikktoriaa2508@mail.ru)
-### Telegram
-[https://t.me/@Vvvikkktoriia](https://t.me/@Vvvikkktoriia)
+**Виктория Водовозова** · Санкт-Петербург, Россия
 
-
-
-## **Ссылки на рабочие платформы**
-### GitHub
-[github.com/viktoriavodovozova](https://github.com/viktoriavodovozova)
-### SourceCraft 
-- [SourceCraft](https://sourcecraft.dev/users/nphne-7npjuqbs/overview)
-## Расположение
-Санкт-Петербург, Россия
+- Email: [Vikktoriaa2508@mail.ru](mailto:Vikktoriaa2508@mail.ru)
+- Telegram: [@Vvvikkktoriia](https://t.me/Vvvikkktoriia)
+- GitHub: [ViktoriaVodovozova](https://github.com/ViktoriaVodovozova)
+- SourceCraft: [Профиль](https://sourcecraft.dev/users/nphne-7npjuqbs/overview)
